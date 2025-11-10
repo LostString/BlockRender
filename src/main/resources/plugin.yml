@@ -1,0 +1,13 @@
+name: BlockRender
+main: dev.loststring.BlockRender
+version: 1.0
+author: LostStr1ng
+api-version: 1.21
+commands:
+  blockrender:
+    description: main command
+    aliases:
+      - br
+      - blockr
+      - brender
+      - render

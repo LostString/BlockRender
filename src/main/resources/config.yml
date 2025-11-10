@@ -1,0 +1,12 @@
+config:
+  time: 2 # in sec
+  perLayer: 2
+messages:
+  onlyPlayer: "&cEste comando solo lo puede ejecutar un jugador"
+  noPermission: "&cNo tienes permisos para ejecutar este comando"
+  reload: "&aPlugin recargado."
+  saved: "&aEstructura guardada como &b%name%"
+  selection: "&cPor favor, seleciona una region con WorldEdit &7(//wand)"
+  load: "&aStructura cargada: &b%name%"
+  notExist: "&cLa structura no existe"
+  finished: "&b¡La estructura se colocó con éxito!"
