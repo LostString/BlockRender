@@ -1,6 +1,12 @@
 config:
   time: 2 # in sec
   perLayer: 2
+  particle:
+    effect: DUST # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html
+    color: 25;229;198 # rr;gg;bb
+    offset: 0.1;0.1;0.1 # x;y;z
+    amount: 5
+    speed: 0.1
 messages:
   onlyPlayer: "&cEste comando solo lo puede ejecutar un jugador"
   noPermission: "&cNo tienes permisos para ejecutar este comando"
